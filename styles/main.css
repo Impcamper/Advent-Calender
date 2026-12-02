@@ -1,0 +1,10 @@
+main{
+        display: flex;
+        flex-wrap: wrap;
+    }
+header{
+    justify-content: center;
+}
+#calendar{
+    justify-content: space-between;
+}
