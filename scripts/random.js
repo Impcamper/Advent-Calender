@@ -18,7 +18,7 @@ function randomizer(data) {
         number=Math.floor(Math.random()*data.length)
         if(!randarray.includes(data[number])){
             randarray.push(data[number])
-            print(data[number])
+            console.log(data[number])
         }
         else{x--;}
     }
