@@ -7,11 +7,14 @@ header{
 #calendar{
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 #calendar div{
     margin: 5px;
     width: 16%;
+    border: solid blue 2px;
 }
 .hidden{
     visibility: collapse;
+    border: none;
 }
