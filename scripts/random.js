@@ -30,7 +30,7 @@ function randomizer(data) {
 const display = (tfs) => {
     const holder = document.getElementById("calendar");
 
-    tfs.foreach((item)=> {
+    tfs.foreach(item => {
         let box = document.createElement("div");
         let tf = document.createElement("h2");
         let person = document.createElement("p");
