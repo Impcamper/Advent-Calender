@@ -7,39 +7,24 @@ async function getTfs(){
     randomizer(data);
     
 }
-async function randomizer(data) {
+function randomizer(data) {
     //This should grab a random assortement of 24 entries.
     //Should be done via generating 24 numbers that protrain to the max size of
     //the data, then fetch the data into a new array
     // aka random number array with no dupes, then use that array to fetch from main array
     //for result array
-    const numarray = [];
     const randarray =[];
-    const x = 24;
-    const result = 0;
-    for (let x =24; x>0; x=x){
-        result = randnum(data.length);
-        if (numarray.includes(result)){
-            continue
+    for(x=0;x<24;x++){
+        number=Math.floor(Math.random()*data.length)
+        if(!randarray.includes(data[number])){
+            randarray.push(data[number])
         }
-        else{
-            numarray.push(result)
-            x--
-        }
+        else{x--;}
     }
-    
-    //then i have the array and use it to move the one list into a new one that is randomized
-    numarray.forEach((num)=> {
-        randarray.push(data.at(num))
-    })
+
     display(randarray.tfs);
 }
 
-async function randnum(max){
-    const minCeiled = Math.ceil(0);
-    const maxFloored = Math.floor(max.length);
-    return numbers = Math.floor(Math.random() * (maxFloored - minCeiled + 1) + minCeiled); 
-}
 
 //finally construction
 const display = (list) => {
