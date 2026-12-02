@@ -41,7 +41,7 @@ function randomizer(data) {
         tf.textContent=item.tf;
         //person.textContent=item.submiter;
         link.textContent=item.submiter;
-        button.textContent("hidden");
+        button.textContent="hidden";
         link.href=item.link;
 //might need to add something to click on?
         box.append(button)
