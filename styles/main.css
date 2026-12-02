@@ -1,3 +1,6 @@
+main{
+    margin: 10px;
+}
 header{
     justify-items: center;
 }
@@ -8,4 +11,7 @@ header{
 #calendar div{
     margin: 5px;
     width: 16%;
+}
+.hidden{
+    visibility: collapse;
 }
