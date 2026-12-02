@@ -31,8 +31,8 @@ function randomizer(data) {
         let link = document.createElement("a");
         let button = document.createElement("button");
 
-       // thing.classList.add("hidden");
-       // button.classList.add("hider");
+        thing.classList.add("hidden");
+        button.classList.add("hider");
         thing.id =(item.tf+"r");
         button.id =(item.tf);
         button.setAttribute("onclick","unhide(this.id)")
