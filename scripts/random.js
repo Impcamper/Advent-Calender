@@ -14,7 +14,7 @@ function randomizer(data) {
     // aka random number array with no dupes, then use that array to fetch from main array
     //for result array
     const randarray =[];
-    for(x=0;x<12;x++){
+    for(x=0;x<24;x++){
         number=Math.floor(Math.random()*data.length)
         if(!randarray.includes(data[number])){
             randarray.push(data[number])
@@ -40,7 +40,7 @@ function randomizer(data) {
 
         tf.textContent=item.tf;
         link.textContent=item.submiter;
-        button.textContent="hidden";
+        button.textContent=randarray.indexOf(item)+1;
         link.href=item.link;
 
         box.append(button)

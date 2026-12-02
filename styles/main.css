@@ -7,7 +7,7 @@ header{
 #calendar{
     display: flex;
     justify-content: space-between;
-    flex-wrap: wrap;
+    flex-wrap: center;
 }
 #calendar div{
     margin: 5px;
@@ -16,5 +16,5 @@ header{
 }
 .hidden{
     visibility: collapse;
-    border: none;
+    border: none !important;
 }
