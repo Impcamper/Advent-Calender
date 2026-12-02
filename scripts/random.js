@@ -33,8 +33,8 @@ function randomizer(data) {
 
        // thing.classList.add("hidden");
        // button.classList.add("hider");
-        thing.id.add(item.tf+"r");
-        button.id.add(item.tf);
+        thing.id =(item.tf+"r");
+        button.id =(item.tf);
         button.setAttribute("onclick","unhide(this.id)")
 
 
