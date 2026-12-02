@@ -27,18 +27,18 @@ function randomizer(data) {
 
 
 //finally construction
-const display = (list) => {
+const display = (tfs) => {
     const holder = document.getElementById("calendar");
 
-    list.foreach((tfs)=> {
+    tfs.foreach((item)=> {
         let box = document.createElement("div");
         let tf = document.createElement("h2");
         let person = document.createElement("p");
         let link = document.createElement("a");
 
-        tf.textContent=tfs.tf;
-        person.textContent=tfs.submiter;
-        link.href=tfs.link;
+        tf.textContent=item.tf;
+        person.textContent=item.submiter;
+        link.href=item.link;
 //might need to add something to click on?
         box.append(tf);
         box.append(person);
