@@ -23,12 +23,30 @@ function randomizer(data) {
         else{x--;}
     }
 
-    display(randarray.tfs);
+    //display(randarray.tfs);
+    const holder = document.getElementById("calendar");
+    randarray.forEach(item => {
+        let box = document.createElement("div");
+        let tf = document.createElement("h2");
+        let person = document.createElement("p");
+        let link = document.createElement("a");
+
+        tf.textContent=item.tf;
+        person.textContent=item.submiter;
+        link.href=item.link;
+//might need to add something to click on?
+        box.append(tf);
+        box.append(person);
+        box.append(link);
+        holder.append(box);
+    })
+
+
 }
 
 
 //finally construction
-const display = (tfs) => {
+/*const display = (tfs) => {
     const holder = document.getElementById("calendar");
 
     tfs.foreach(item => {
@@ -46,6 +64,6 @@ const display = (tfs) => {
         box.append(link);
         holder.append(box);
     })
-}
+}*/
 
 getTfs();
