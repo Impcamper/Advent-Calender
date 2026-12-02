@@ -19,6 +19,13 @@
     <footer><p>I think some stuff will go down here. maybe cookie reseter</p>
     </footer>
     <script src="scripts/random.js"></script>
-    <script src="scripts/buttons.js"></script>
+    <script type="text/javascript">
+        function unhide(responder){
+            const buttonel = document.getElementById(responder);
+            const main = document.getElementById(responder+"r");
+            buttonel.style.visibility="collapse";
+            main.style.visibility="visible"
+        }
+    </script>
 </body>
 </html>

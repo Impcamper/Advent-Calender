@@ -18,11 +18,9 @@ function randomizer(data) {
         number=Math.floor(Math.random()*data.length)
         if(!randarray.includes(data[number])){
             randarray.push(data[number])
-            console.log(data[number])
         }
         else{x--;}
     }
-    console.log(randarray)
     //display(randarray.tfs);
     const holder = document.getElementById("calendar");
     randarray.forEach(item => {
@@ -33,17 +31,18 @@ function randomizer(data) {
         let link = document.createElement("a");
         let button = document.createElement("button");
 
-        thing.classList.add("hidden");
-        button.classList.add("hider");
-        thing.classList.add(item.tf);
-        button.classList.add(item.tf);
+       // thing.classList.add("hidden");
+       // button.classList.add("hider");
+        thing.id.add(item.tf+"r");
+        button.id.add(item.tf);
+        button.setAttribute("onclick","unhide(this.id)")
+
 
         tf.textContent=item.tf;
-        //person.textContent=item.submiter;
         link.textContent=item.submiter;
         button.textContent="hidden";
         link.href=item.link;
-//might need to add something to click on?
+
         box.append(button)
         thing.append(tf);
         //box.append(person);
@@ -51,7 +50,6 @@ function randomizer(data) {
         box.append(thing)
 
         console.log(item)
-        console.log(box)
 
         holder.append(box);
     })
