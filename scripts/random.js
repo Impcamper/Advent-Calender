@@ -4,7 +4,7 @@ const url="json/data.json";
 async function getTfs(){
     const response = await fetch(url);
     const data = await response.json();
-    randomizer(data);
+    randomizer(data.tfs);
     
 }
 function randomizer(data) {
