@@ -30,15 +30,15 @@ function randomizer(data) {
 const display = (list) => {
     const holder = document.getElementById("calendar");
 
-    list.foreach((list)=> {
+    list.foreach((tfs)=> {
         let box = document.createElement("div");
         let tf = document.createElement("h2");
         let person = document.createElement("p");
         let link = document.createElement("a");
 
-        tf.textContent=list.tf;
-        person.textContent=list.submiter;
-        link.href=list.link;
+        tf.textContent=tfs.tf;
+        person.textContent=tfs.submiter;
+        link.href=tfs.link;
 //might need to add something to click on?
         box.append(tf);
         box.append(person);
