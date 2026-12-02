@@ -28,15 +28,16 @@ function randomizer(data) {
     randarray.forEach(item => {
         let box = document.createElement("div");
         let tf = document.createElement("h2");
-        let person = document.createElement("p");
+        //let person = document.createElement("p");
         let link = document.createElement("a");
 
         tf.textContent=item.tf;
-        person.textContent=item.submiter;
+        //person.textContent=item.submiter;
+        link.textContent=item.submiter;
         link.href=item.link;
 //might need to add something to click on?
         box.append(tf);
-        box.append(person);
+        //box.append(person);
         box.append(link);
 
         console.log(item)
