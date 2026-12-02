@@ -22,7 +22,7 @@ function randomizer(data) {
         }
         else{x--;}
     }
-
+    console.log(randarray)
     //display(randarray.tfs);
     const holder = document.getElementById("calendar");
     randarray.forEach(item => {
@@ -38,6 +38,10 @@ function randomizer(data) {
         box.append(tf);
         box.append(person);
         box.append(link);
+
+        console.log(item)
+        console.log(box)
+
         holder.append(box);
     })
 
