@@ -14,6 +14,7 @@ function randomizer(data) {
     // aka random number array with no dupes, then use that array to fetch from main array
     //for result array
     const randarray =[];
+    if (!localStorage.getItem("array")){
     for(x=0;x<24;x++){
         number=Math.floor(Math.random()*data.length)
         if(!randarray.includes(data[number])){
@@ -21,7 +22,11 @@ function randomizer(data) {
         }
         else{x--;}
     }
-    //display(randarray.tfs);
+    localStorage.setItem("array",JSON.stringify(randarray));
+    }
+    else{
+        randarray = JSON.parse(localStorage.getItem("array"));
+    }
     const holder = document.getElementById("calendar");
     randarray.forEach(item => {
         let box = document.createElement("div");
