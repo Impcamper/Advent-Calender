@@ -25,7 +25,7 @@ function randomizer(data) {
     localStorage.setItem("array",JSON.stringify(randarray));
     }
     else{
-        randarray.splice(0,0,JSON.parse(localStorage.getItem("array")));
+        randarray.splice(0,randarray.length,JSON.parse(localStorage.getItem("array")));
     }
     const holder = document.getElementById("calendar");
     randarray.forEach(item => {
