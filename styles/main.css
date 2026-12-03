@@ -24,6 +24,10 @@ button{
     width: 16%;
     border: solid blue 2px;
 }
+#calendar button{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
 .hidden{
     visibility: collapse;
     position: relative;
