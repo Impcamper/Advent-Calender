@@ -23,6 +23,6 @@ button{
 .hidden{
     visibility: collapse;
     position: relative;
-    top: auto;
+    top: -100%;
     border: none !important;
 }
