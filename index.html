@@ -11,13 +11,13 @@
 <body>
     <header><h1>Please TF Me Advent Calendar</h1></header>
     <main>
-        <h2>Main area</h2>
+        <!--<h2>Main area</h2>-->
         <!--So, not sure if i want everything to fit into it's own section, or have the sections
         be fancy buttons that open a larger section on top-->
         <section id="calendar"></section>
     </main>
     <footer><p>Reset randomization.</p>
-        <button onclick="localStorage.clear(); getTfs();" id="reset">Reset Calendar</button>
+        <button onclick="localStorage.clear();document.getElementById('calendar').innerHTML=''; getTfs();" id="reset">Reset Calendar</button>
     </footer>
     <script src="scripts/random.js"></script>
     <script type="text/javascript">
