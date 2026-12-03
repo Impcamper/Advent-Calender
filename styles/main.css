@@ -19,11 +19,12 @@ button{
     justify-content: center;
     flex-wrap: wrap;
 }
-#calendar div{
-    margin: 5px;
+div{
     width: 16%;
+    margin: 5px;
     border: solid blue 2px;
 }
+
 #calendar button{
     font-size: large;
     font-family: 'Times New Roman', Times, serif;
@@ -32,5 +33,6 @@ button{
     visibility: collapse;
     position: relative;
     top: -100%;
-    border: none !important;
+    width: 95%;
+    border: none;
 }
