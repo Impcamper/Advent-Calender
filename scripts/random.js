@@ -33,7 +33,6 @@ function randomizer(data) {
         let box = document.createElement("div");
         let thing = document.createElement("div")
         let tf = document.createElement("h2");
-        //let person = document.createElement("p");
         let link = document.createElement("a");
         let button = document.createElement("button");
 
@@ -51,11 +50,10 @@ function randomizer(data) {
 
         box.append(button)
         thing.append(tf);
-        //box.append(person);
         thing.append(link);
         box.append(thing)
 
-        console.log(item)
+        //console.log(item)
 
         holder.append(box);
     })
